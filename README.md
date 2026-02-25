@@ -1,6 +1,5 @@
-## Hi there 👋
+## Hi, I'm Suraj Ghale 👋
 
-<!--
 **WordPress & PHP Developer** | Custom Plugins, Themes, and Integrations  
 
 📍 Based in UK
@@ -41,4 +40,3 @@ I am a passionate WordPress & PHP developer with 5+ years of experience building
 
 ## ⚡ Fun Fact
 I love exploring **new WordPress techniques, optimizing performance**, and contributing to open-source projects whenever possible!
--->
